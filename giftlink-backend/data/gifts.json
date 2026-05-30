@@ -1,0 +1,18 @@
+[
+  {"name": "Vintage Lamp", "category": "Home Decor", "condition": "Good", "age_years": 3, "description": "A beautiful vintage lamp in good condition"},
+  {"name": "Mountain Bike", "category": "Sports", "condition": "Excellent", "age_years": 1, "description": "Barely used mountain bike"},
+  {"name": "Coffee Table", "category": "Furniture", "condition": "Good", "age_years": 5, "description": "Solid wood coffee table"},
+  {"name": "Blender", "category": "Kitchen", "condition": "Like New", "age_years": 1, "description": "High-speed blender"},
+  {"name": "Bookshelf", "category": "Furniture", "condition": "Good", "age_years": 4, "description": "5-shelf wooden bookcase"},
+  {"name": "Yoga Mat", "category": "Sports", "condition": "Like New", "age_years": 1, "description": "Non-slip yoga mat"},
+  {"name": "Desk Lamp", "category": "Electronics", "condition": "Good", "age_years": 2, "description": "LED desk lamp with USB port"},
+  {"name": "Toaster Oven", "category": "Kitchen", "condition": "Good", "age_years": 3, "description": "Compact toaster oven"},
+  {"name": "Acoustic Guitar", "category": "Music", "condition": "Good", "age_years": 6, "description": "6-string acoustic guitar"},
+  {"name": "Winter Jacket", "category": "Clothing", "condition": "Good", "age_years": 2, "description": "Warm winter jacket size M"},
+  {"name": "Board Game Set", "category": "Toys", "condition": "Like New", "age_years": 1, "description": "Collection of classic board games"},
+  {"name": "Camping Tent", "category": "Sports", "condition": "Good", "age_years": 3, "description": "4-person camping tent"},
+  {"name": "Microwave", "category": "Kitchen", "condition": "Good", "age_years": 4, "description": "700W countertop microwave"},
+  {"name": "Bicycle Helmet", "category": "Sports", "condition": "Excellent", "age_years": 1, "description": "Adult bicycle helmet"},
+  {"name": "Floor Lamp", "category": "Home Decor", "condition": "Good", "age_years": 2, "description": "Modern floor lamp"},
+  {"name": "Backpack", "category": "Clothing", "condition": "Good", "age_years": 2, "description": "Large hiking backpack"}
+]

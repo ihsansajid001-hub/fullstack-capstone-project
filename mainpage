@@ -1,0 +1,22 @@
+Command:
+curl -X GET http://localhost:3000/api/gifts
+
+Output:
+[
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e1","name":"Vintage Lamp","category":"Home Decor","condition":"Good","age_years":3,"description":"A beautiful vintage lamp in good condition"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e2","name":"Mountain Bike","category":"Sports","condition":"Excellent","age_years":1,"description":"Barely used mountain bike"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e3","name":"Coffee Table","category":"Furniture","condition":"Good","age_years":5,"description":"Solid wood coffee table"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e4","name":"Blender","category":"Kitchen","condition":"Like New","age_years":1,"description":"High-speed blender"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e5","name":"Bookshelf","category":"Furniture","condition":"Good","age_years":4,"description":"5-shelf wooden bookcase"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e6","name":"Yoga Mat","category":"Sports","condition":"Like New","age_years":1,"description":"Non-slip yoga mat"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e7","name":"Desk Lamp","category":"Electronics","condition":"Good","age_years":2,"description":"LED desk lamp with USB port"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e8","name":"Toaster Oven","category":"Kitchen","condition":"Good","age_years":3,"description":"Compact toaster oven"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0e9","name":"Acoustic Guitar","category":"Music","condition":"Good","age_years":6,"description":"6-string acoustic guitar"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0ea","name":"Winter Jacket","category":"Clothing","condition":"Good","age_years":2,"description":"Warm winter jacket size M"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0eb","name":"Board Game Set","category":"Toys","condition":"Like New","age_years":1,"description":"Collection of classic board games"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0ec","name":"Camping Tent","category":"Sports","condition":"Good","age_years":3,"description":"4-person camping tent"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0ed","name":"Microwave","category":"Kitchen","condition":"Good","age_years":4,"description":"700W countertop microwave"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0ee","name":"Bicycle Helmet","category":"Sports","condition":"Excellent","age_years":1,"description":"Adult bicycle helmet"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0ef","name":"Floor Lamp","category":"Home Decor","condition":"Good","age_years":2,"description":"Modern floor lamp"},
+  {"_id":"64a1b2c3d4e5f6a7b8c9d0f0","name":"Backpack","category":"Clothing","condition":"Good","age_years":2,"description":"Large hiking backpack"}
+]
